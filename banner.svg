@@ -15,7 +15,7 @@
 <circle class="b" cx="220" cy="210" r="174" fill="none" stroke="#818cf8" stroke-width="2" stroke-dasharray="4 18"/>
 <text x="450" y="125" font-family="Consolas,'Courier New',monospace" font-size="28" fill="#38bdf8">⚡ Turning Ideas Into Reality</text>
 <text x="446" y="205" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="70" font-weight="800" fill="url(#g)">Mohamed Mostafa</text>
-<text class="r" x="450" y="265" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="34" fill="#7dd3fc" style="animation-delay:0s">Junior Software Developer</text><text class="r" x="450" y="265" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="34" fill="#7dd3fc" style="animation-delay:3s">HTML · CSS · JavaScript · Python · C++</text><text class="r" x="450" y="265" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="34" fill="#7dd3fc" style="animation-delay:6s">Always Learning, Always Building</text>
+<text class="r" x="450" y="265" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="34" fill="#7dd3fc" style="animation-delay:0s">Software &amp; Web Developer</text><text class="r" x="450" y="265" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="34" fill="#7dd3fc" style="animation-delay:3s">HTML · CSS · JavaScript · Python · C++</text><text class="r" x="450" y="265" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" font-size="34" fill="#7dd3fc" style="animation-delay:6s">Always Learning, Always Building</text>
 <path d="M450 300H1140" stroke="#1e3a5f" stroke-width="3"/><path class="l" d="M450 300H1140" stroke="url(#g)" stroke-width="3"/>
 <text x="450" y="352" font-family="Consolas,'Courier New',monospace" font-size="26" fill="#94a3b8">Hamo.Web</text>
 </svg>
